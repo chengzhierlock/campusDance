@@ -1,0 +1,358 @@
+
+.container.data-v-480f3300 {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #F8F9FA 0%, #FFFFFF 100%);
+  display: flex;
+  flex-direction: column;
+}
+
+/* 页面头部 */
+.page-header.data-v-480f3300 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 48rpx 32rpx 24rpx;
+}
+.header-left.data-v-480f3300 {
+  width: 80rpx;
+  height: 80rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.back-icon.data-v-480f3300 {
+  font-size: 40rpx;
+  color: #333333;
+  font-weight: 600;
+}
+.header-right.data-v-480f3300 {
+  width: 80rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.add-btn.data-v-480f3300 {
+  font-size: 48rpx;
+  color: #FF6B35;
+  font-weight: 300;
+}
+
+/* 统计卡片 */
+.stats-row.data-v-480f3300 {
+  display: flex;
+  padding: 0 32rpx 24rpx;
+  gap: 16rpx;
+}
+.stat-card.data-v-480f3300 {
+  flex: 1;
+  background: #FFFFFF;
+  border-radius: 16rpx;
+  padding: 24rpx 16rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.06);
+}
+.stat-number.data-v-480f3300 {
+  font-size: 36rpx;
+  font-weight: 800;
+  color: #FF6B35;
+  margin-bottom: 8rpx;
+}
+.stat-label.data-v-480f3300 {
+  font-size: 22rpx;
+  color: #999999;
+}
+
+/* 筛选栏 */
+.filter-bar.data-v-480f3300 {
+  padding: 0 32rpx 24rpx;
+}
+.filter-scroll.data-v-480f3300 {
+  white-space: nowrap;
+}
+.filter-item.data-v-480f3300 {
+  display: inline-block;
+  padding: 16rpx 32rpx;
+  margin-right: 16rpx;
+  background: #F0F2F5;
+  border-radius: 32rpx;
+  transition: all 0.3s ease;
+}
+.filter-active.data-v-480f3300 {
+  background: linear-gradient(135deg, #FF6B35 0%, #FF8C42 100%);
+  box-shadow: 0 4rpx 12rpx rgba(255, 107, 53, 0.2);
+}
+.filter-active .filter-text.data-v-480f3300 {
+  color: #FFFFFF;
+}
+.filter-text.data-v-480f3300 {
+  font-size: 26rpx;
+  font-weight: 500;
+  color: #666666;
+}
+
+/* 课程列表 */
+.course-list.data-v-480f3300 {
+  flex: 1;
+  padding: 0 32rpx;
+}
+
+/* 空状态 */
+.empty-state.data-v-480f3300 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 120rpx 32rpx;
+}
+.empty-icon.data-v-480f3300 {
+  font-size: 80rpx;
+  margin-bottom: 24rpx;
+}
+.empty-title.data-v-480f3300 {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #333333;
+  margin-bottom: 12rpx;
+}
+.empty-desc.data-v-480f3300 {
+  font-size: 26rpx;
+  color: #999999;
+}
+
+/* 课程卡片 */
+.course-card.data-v-480f3300 {
+  background: #FFFFFF;
+  border-radius: 20rpx;
+  margin-bottom: 24rpx;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+}
+.course-main.data-v-480f3300 {
+  padding: 28rpx;
+}
+.course-header.data-v-480f3300 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20rpx;
+}
+.course-name.data-v-480f3300 {
+  font-size: 30rpx;
+  font-weight: 700;
+  color: #333333;
+}
+.course-info.data-v-480f3300 {
+  margin-bottom: 20rpx;
+}
+.info-row.data-v-480f3300 {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+  margin-bottom: 12rpx;
+}
+.info-icon.data-v-480f3300 {
+  font-size: 24rpx;
+  width: 40rpx;
+  text-align: center;
+}
+.info-text.data-v-480f3300 {
+  font-size: 26rpx;
+  color: #666666;
+}
+.course-status.data-v-480f3300 {
+  display: flex;
+  justify-content: flex-end;
+}
+.status-badge.data-v-480f3300 {
+  padding: 8rpx 20rpx;
+  border-radius: 8rpx;
+  font-size: 22rpx;
+  font-weight: 600;
+}
+.status-upcoming.data-v-480f3300 {
+  background: rgba(74, 144, 226, 0.15);
+  color: #4A90E2;
+}
+.status-ongoing.data-v-480f3300 {
+  background: rgba(255, 107, 53, 0.15);
+  color: #FF6B35;
+}
+.status-ended.data-v-480f3300 {
+  background: rgba(153, 153, 153, 0.15);
+  color: #999999;
+}
+
+/* 操作按钮 */
+.course-actions.data-v-480f3300 {
+  display: flex;
+  border-top: 2rpx solid #F0F2F5;
+}
+.btn-action.data-v-480f3300 {
+  flex: 1;
+  padding: 24rpx;
+  background: transparent;
+  border: none;
+  font-size: 28rpx;
+  font-weight: 600;
+}
+.btn-edit.data-v-480f3300 {
+  color: #4A90E2;
+  border-right: 2rpx solid #F0F2F5;
+}
+.btn-delete.data-v-480f3300 {
+  color: #FF6B35;
+}
+
+/* 弹窗 */
+.modal-mask.data-v-480f3300 {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  z-index: 1000;
+}
+.modal-content.data-v-480f3300 {
+  width: 100%;
+  max-height: 80vh;
+  background: #FFFFFF;
+  border-radius: 32rpx 32rpx 0 0;
+  display: flex;
+  flex-direction: column;
+}
+.modal-header.data-v-480f3300 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 32rpx;
+  border-bottom: 2rpx solid #F0F2F5;
+}
+.modal-title.data-v-480f3300 {
+  font-size: 32rpx;
+  font-weight: 700;
+  color: #333333;
+}
+.modal-close.data-v-480f3300 {
+  font-size: 40rpx;
+  color: #999999;
+  padding: 8rpx;
+}
+.modal-body.data-v-480f3300 {
+  flex: 1;
+  padding: 32rpx;
+  max-height: 60vh;
+}
+.modal-footer.data-v-480f3300 {
+  display: flex;
+  gap: 24rpx;
+  padding: 24rpx 32rpx calc(24rpx + env(safe-area-inset-bottom));
+  border-top: 2rpx solid #F0F2F5;
+}
+
+/* 表单 */
+.form-item.data-v-480f3300 {
+  margin-bottom: 32rpx;
+}
+.form-row.data-v-480f3300 {
+  display: flex;
+  gap: 24rpx;
+}
+.flex-1.data-v-480f3300 {
+  flex: 1;
+}
+.form-label.data-v-480f3300 {
+  display: block;
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #333333;
+  margin-bottom: 16rpx;
+}
+.form-input.data-v-480f3300 {
+  height: 88rpx;
+  background: #F8F9FA;
+  border: 2rpx solid #E8E8E8;
+  border-radius: 12rpx;
+  padding: 0 24rpx;
+  font-size: 28rpx;
+  color: #333333;
+}
+.form-picker.data-v-480f3300 {
+  height: 88rpx;
+  background: #F8F9FA;
+  border: 2rpx solid #E8E8E8;
+  border-radius: 12rpx;
+  padding: 0 24rpx;
+  display: flex;
+  align-items: center;
+  font-size: 28rpx;
+  color: #333333;
+}
+
+/* 舞种选项 */
+.style-options.data-v-480f3300 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16rpx;
+}
+.style-option.data-v-480f3300 {
+  padding: 16rpx 32rpx;
+  background: #F0F2F5;
+  border-radius: 32rpx;
+  font-size: 26rpx;
+  color: #666666;
+  transition: all 0.3s ease;
+}
+.style-active.data-v-480f3300 {
+  background: linear-gradient(135deg, #FF6B35 0%, #FF8C42 100%);
+  color: #FFFFFF;
+}
+
+/* 按钮 */
+.btn-cancel.data-v-480f3300 {
+  flex: 1;
+  height: 88rpx;
+  background: #F0F2F5;
+  border-radius: 44rpx;
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #666666;
+  border: none;
+}
+.btn-confirm.data-v-480f3300 {
+  flex: 1;
+  height: 88rpx;
+  background: linear-gradient(135deg, #FF6B35 0%, #FF8C42 100%);
+  border-radius: 44rpx;
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #FFFFFF;
+  border: none;
+  box-shadow: 0 8rpx 24rpx rgba(255, 107, 53, 0.3);
+}
+
+/* 舞种标签 */
+.tag.data-v-480f3300 {
+  display: inline-flex;
+  align-items: center;
+  padding: 8rpx 16rpx;
+  border-radius: 8rpx;
+  font-size: 20rpx;
+  font-weight: 600;
+}
+.tag-hiphop.data-v-480f3300 { background: rgba(232, 93, 4, 0.15); color: #E85D04;
+}
+.tag-jazz.data-v-480f3300 { background: rgba(232, 62, 140, 0.15); color: #E83E8C;
+}
+.tag-breaking.data-v-480f3300 { background: rgba(0, 150, 199, 0.15); color: #0096C7;
+}
+.tag-popping.data-v-480f3300 { background: rgba(157, 78, 221, 0.15); color: #9D4EDD;
+}
+.tag-locking.data-v-480f3300 { background: rgba(255, 183, 3, 0.15); color: #FFB703;
+}
+.tag-urban.data-v-480f3300 { background: rgba(6, 214, 160, 0.15); color: #06D6A0;
+}

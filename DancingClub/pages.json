@@ -1,0 +1,91 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "CampusDance",
+				"navigationBarBackgroundColor": "#FF6B35",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/courses/courses",
+			"style": {
+				"navigationBarTitleText": "课程预约",
+				"navigationBarBackgroundColor": "#FF6B35",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/user/user",
+			"style": {
+				"navigationBarTitleText": "个人中心",
+				"navigationBarBackgroundColor": "#FF6B35",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/bookings/bookings",
+			"style": {
+				"navigationBarTitleText": "我的预约",
+				"navigationBarBackgroundColor": "#FF6B35",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/login/login",
+			"style": {
+				"navigationBarTitleText": "登录",
+				"navigationBarBackgroundColor": "#FF6B35",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/course-manage/course-manage",
+			"style": {
+				"navigationBarTitleText": "课程管理",
+				"navigationBarBackgroundColor": "#FF6B35",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/profile-edit/profile-edit",
+			"style": {
+				"navigationBarTitleText": "完善个人信息",
+				"enablePullDownRefresh": false
+    }
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "white",
+		"navigationBarTitleText": "CampusDance",
+		"navigationBarBackgroundColor": "#FF6B35",
+		"backgroundColor": "#F8F9FA"
+	},
+	"tabBar": {
+		"color": "#999999",
+		"selectedColor": "#FF6B35",
+		"backgroundColor": "#FFFFFF",
+		"borderStyle": "white",
+		"list": [
+			{
+				"pagePath": "pages/index/index",
+				"text": "首页",
+				"iconPath": "static/images/home.png",
+				"selectedIconPath": "static/images/home-active.png"
+			},
+			{
+				"pagePath": "pages/courses/courses",
+				"text": "课程",
+				"iconPath": "static/images/course.png",
+				"selectedIconPath": "static/images/course-active.png"
+			},
+			{
+				"pagePath": "pages/user/user",
+				"text": "我的",
+				"iconPath": "static/images/user.png",
+				"selectedIconPath": "static/images/user-active.png"
+			}
+		]
+	}
+}

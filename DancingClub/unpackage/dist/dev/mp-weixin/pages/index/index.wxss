@@ -1,0 +1,100 @@
+
+.container.data-v-1cf27b2a {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #F8F9FA 0%, #FFFFFF 50%, #F8F9FA 100%);
+  padding: 48rpx 32rpx;
+  padding-bottom: calc(48rpx + env(safe-area-inset-bottom));
+}
+
+/* 头部区域 */
+.header.data-v-1cf27b2a {
+  margin-bottom: 64rpx;
+  padding-top: 40rpx;
+}
+.logo-section.data-v-1cf27b2a {
+  display: flex;
+  align-items: center;
+  gap: 24rpx;
+  margin-bottom: 24rpx;
+}
+.logo-icon.data-v-1cf27b2a {
+  width: 96rpx;
+  height: 96rpx;
+  background: linear-gradient(135deg, #FF6B35 0%, #FF8C42 100%);
+  border-radius: 24rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48rpx;
+  box-shadow: 0 8rpx 24rpx rgba(255, 107, 53, 0.3);
+}
+.logo-text.data-v-1cf27b2a {
+  display: flex;
+  flex-direction: column;
+}
+.slogan.data-v-1cf27b2a {
+  font-size: 28rpx;
+  color: #999999;
+  letter-spacing: 8rpx;
+  text-transform: uppercase;
+}
+
+/* 功能卡片 */
+.feature-cards.data-v-1cf27b2a {
+  margin-bottom: 64rpx;
+}
+.feature-card.data-v-1cf27b2a {
+  display: flex;
+  align-items: center;
+  gap: 24rpx;
+  margin-bottom: 24rpx;
+  transition: all 0.3s ease;
+  background: #FFFFFF;
+  border-radius: 24rpx;
+  padding: 32rpx;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.06);
+}
+.feature-card.data-v-1cf27b2a:active {
+  transform: scale(0.98);
+  background: linear-gradient(135deg, #FFF5F2 0%, #FFFFFF 100%);
+}
+.feature-icon.data-v-1cf27b2a {
+  width: 80rpx;
+  height: 80rpx;
+  background: rgba(255, 107, 53, 0.15);
+  border-radius: 20rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40rpx;
+}
+.feature-content.data-v-1cf27b2a {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8rpx;
+}
+.feature-arrow.data-v-1cf27b2a {
+  font-size: 32rpx;
+  color: #FF6B35;
+  font-weight: 700;
+}
+
+/* 舞种展示 */
+.dance-styles.data-v-1cf27b2a {
+  margin-bottom: 64rpx;
+}
+.section-title.data-v-1cf27b2a {
+  margin-bottom: 32rpx;
+}
+.style-tags.data-v-1cf27b2a {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16rpx;
+}
+
+/* 底部按钮 */
+.bottom-section.data-v-1cf27b2a {
+  margin-top: auto;
+  padding-top: 32rpx;
+}

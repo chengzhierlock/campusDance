@@ -1,0 +1,270 @@
+
+.container.data-v-8e81932b {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #F8F9FA 0%, #FFFFFF 100%);
+  display: flex;
+  flex-direction: column;
+}
+
+/* 页面头部 */
+.page-header.data-v-8e81932b {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 48rpx 32rpx 24rpx;
+}
+.header-left.data-v-8e81932b {
+  width: 80rpx;
+  height: 80rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.back-icon.data-v-8e81932b {
+  font-size: 40rpx;
+  color: #333333;
+  font-weight: 600;
+}
+.header-right.data-v-8e81932b {
+  width: 80rpx;
+}
+
+/* 筛选标签 */
+.filter-tabs.data-v-8e81932b {
+  display: flex;
+  padding: 0 32rpx 24rpx;
+  gap: 16rpx;
+}
+.tab-item.data-v-8e81932b {
+  display: flex;
+  align-items: center;
+  gap: 8rpx;
+  padding: 16rpx 32rpx;
+  background: #F0F2F5;
+  border-radius: 32rpx;
+  transition: all 0.3s ease;
+}
+.tab-active.data-v-8e81932b {
+  background: linear-gradient(135deg, #FF6B35 0%, #FF8C42 100%);
+  box-shadow: 0 4rpx 12rpx rgba(255, 107, 53, 0.2);
+}
+.tab-active .tab-text.data-v-8e81932b {
+  color: #FFFFFF;
+}
+.tab-text.data-v-8e81932b {
+  font-size: 26rpx;
+  font-weight: 500;
+  color: #666666;
+}
+.tab-badge.data-v-8e81932b {
+  min-width: 32rpx;
+  height: 32rpx;
+  padding: 0 8rpx;
+  background: #FF6B35;
+  border-radius: 16rpx;
+  font-size: 20rpx;
+  font-weight: 600;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.tab-active .tab-badge.data-v-8e81932b {
+  background: #FFFFFF;
+  color: #FF6B35;
+}
+
+/* 预约列表 */
+.booking-list.data-v-8e81932b {
+  flex: 1;
+  padding: 0 32rpx;
+}
+
+/* 空状态 */
+.empty-state.data-v-8e81932b {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 120rpx 32rpx;
+}
+.empty-icon.data-v-8e81932b {
+  font-size: 80rpx;
+  margin-bottom: 24rpx;
+}
+.empty-title.data-v-8e81932b {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #333333;
+  margin-bottom: 12rpx;
+}
+.empty-desc.data-v-8e81932b {
+  font-size: 26rpx;
+  color: #999999;
+  margin-bottom: 48rpx;
+}
+.btn-explore.data-v-8e81932b {
+  padding: 24rpx 48rpx;
+  background: linear-gradient(135deg, #FF6B35 0%, #FF8C42 100%);
+  border-radius: 40rpx;
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #FFFFFF;
+  border: none;
+  box-shadow: 0 8rpx 24rpx rgba(255, 107, 53, 0.3);
+}
+
+/* 预约卡片 */
+.booking-card.data-v-8e81932b {
+  background: #FFFFFF;
+  border-radius: 24rpx;
+  margin-bottom: 24rpx;
+  padding: 32rpx;
+  box-shadow: 0 4rpx 20rpx rgba(0, 0, 0, 0.06);
+  position: relative;
+  overflow: hidden;
+}
+
+/* 状态标签 */
+.status-tag.data-v-8e81932b {
+  position: absolute;
+  top: 0;
+  right: 0;
+  padding: 12rpx 24rpx;
+  border-radius: 0 24rpx 0 24rpx;
+  font-size: 22rpx;
+  font-weight: 600;
+}
+.status-upcoming.data-v-8e81932b {
+  background: rgba(74, 144, 226, 0.15);
+  color: #4A90E2;
+}
+.status-completed.data-v-8e81932b {
+  background: rgba(80, 200, 120, 0.15);
+  color: #50C878;
+}
+.status-cancelled.data-v-8e81932b {
+  background: rgba(153, 153, 153, 0.15);
+  color: #999999;
+}
+
+/* 课程信息 */
+.course-info.data-v-8e81932b {
+  margin-bottom: 24rpx;
+}
+.info-header.data-v-8e81932b {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+  margin-bottom: 24rpx;
+  padding-right: 120rpx;
+}
+.course-name.data-v-8e81932b {
+  font-size: 32rpx;
+  font-weight: 700;
+  color: #333333;
+}
+.info-detail.data-v-8e81932b {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+}
+.detail-row.data-v-8e81932b {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+}
+.detail-icon.data-v-8e81932b {
+  font-size: 28rpx;
+  width: 40rpx;
+  text-align: center;
+}
+.detail-text.data-v-8e81932b {
+  font-size: 26rpx;
+  color: #666666;
+}
+
+/* 操作按钮 */
+.card-actions.data-v-8e81932b {
+  display: flex;
+  gap: 16rpx;
+  margin-bottom: 24rpx;
+  padding-top: 24rpx;
+  border-top: 2rpx solid #F0F2F5;
+}
+.btn-cancel.data-v-8e81932b {
+  flex: 1;
+  padding: 20rpx 32rpx;
+  background: #F0F2F5;
+  border-radius: 32rpx;
+  font-size: 26rpx;
+  font-weight: 600;
+  color: #666666;
+  border: none;
+}
+.btn-review.data-v-8e81932b {
+  flex: 1;
+  padding: 20rpx 32rpx;
+  background: linear-gradient(135deg, #FF6B35 0%, #FF8C42 100%);
+  border-radius: 32rpx;
+  font-size: 26rpx;
+  font-weight: 600;
+  color: #FFFFFF;
+  border: none;
+  box-shadow: 0 4rpx 16rpx rgba(255, 107, 53, 0.3);
+}
+.btn-view.data-v-8e81932b {
+  flex: 1;
+  padding: 20rpx 32rpx;
+  background: #FFFFFF;
+  border: 2rpx solid #4A90E2;
+  border-radius: 32rpx;
+  font-size: 26rpx;
+  font-weight: 600;
+  color: #4A90E2;
+}
+.btn-rebook.data-v-8e81932b {
+  flex: 1;
+  padding: 20rpx 32rpx;
+  background: linear-gradient(135deg, #FF6B35 0%, #FF8C42 100%);
+  border-radius: 32rpx;
+  font-size: 26rpx;
+  font-weight: 600;
+  color: #FFFFFF;
+  border: none;
+  box-shadow: 0 4rpx 16rpx rgba(255, 107, 53, 0.3);
+}
+
+/* 预约信息 */
+.booking-meta.data-v-8e81932b {
+  display: flex;
+  flex-direction: column;
+  gap: 8rpx;
+  padding-top: 24rpx;
+  border-top: 2rpx solid #F0F2F5;
+}
+.meta-text.data-v-8e81932b {
+  font-size: 22rpx;
+  color: #999999;
+}
+
+/* 舞种标签 */
+.tag.data-v-8e81932b {
+  display: inline-flex;
+  align-items: center;
+  padding: 8rpx 16rpx;
+  border-radius: 8rpx;
+  font-size: 20rpx;
+  font-weight: 600;
+}
+.tag-hiphop.data-v-8e81932b { background: rgba(232, 93, 4, 0.15); color: #E85D04;
+}
+.tag-jazz.data-v-8e81932b { background: rgba(232, 62, 140, 0.15); color: #E83E8C;
+}
+.tag-breaking.data-v-8e81932b { background: rgba(0, 150, 199, 0.15); color: #0096C7;
+}
+.tag-popping.data-v-8e81932b { background: rgba(157, 78, 221, 0.15); color: #9D4EDD;
+}
+.tag-locking.data-v-8e81932b { background: rgba(255, 183, 3, 0.15); color: #FFB703;
+}
+.tag-urban.data-v-8e81932b { background: rgba(6, 214, 160, 0.15); color: #06D6A0;
+}

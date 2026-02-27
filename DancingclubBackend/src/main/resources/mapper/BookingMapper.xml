@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.dancingclub.mapper.BookingMapper">
+
+    <!-- 查询用户的预约列表（包含课程信息） -->
+    <select id="selectListByUserId" resultType="com.dancingclub.entity.Booking">
+        SELECT
+            b.*,
+            c.name as course_name,
+            c.dance_style,
+            c.instructor,
+            c.location,
+            c.course_date,
+            c.start_time
+        FROM bookings b
+        LEFT JOIN courses c ON b.course_id = c.id
+        WHERE b.user_id = #{userId}
+          AND b.deleted = 0
+        ORDER BY b.created_at DESC
+    </select>
+
+</mapper>
